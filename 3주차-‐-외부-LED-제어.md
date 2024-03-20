@@ -38,4 +38,32 @@ void loop() {
 <img width="844" alt="스크린샷 2024-03-20 152232" src="https://github.com/jiwoo0914/23_SmartDevicePractice/assets/163699623/c6e9787b-43d8-4f71-a2c5-a4823e0bbb05">
 
 
+https://github.com/jiwoo0914/23_SmartDevicePractice/assets/163699623/955d1076-3d74-4c6e-87a7-587616dc197f
+
+
+## 버튼 모듈듈 (스위치)
+
+const int buttonPin = 33;
+const int ledPin = 4;
+int buttonState = 0;
+
+void setup() {
+
+  pinMode(ledPin, OUTPUT);
+
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+
+  buttonState = digitalRead(buttonPin);
+
+  if (buttonState == LOW)
+
+    digitalWrite(ledPin, HIGH);
+  } else {
+
+    digitalWrite(ledPin, LOW);
+  }
+}
 
