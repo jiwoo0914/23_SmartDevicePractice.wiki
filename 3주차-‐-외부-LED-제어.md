@@ -13,7 +13,7 @@ https://github.com/jiwoo0914/23_SmartDevicePractice/assets/163699623/00cb9e09-89
 
 
 
-##코드 작성
+## 코드 작성
 
 const int ledPin = 4;
 void setup() {
