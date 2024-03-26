@@ -67,3 +67,9 @@ void loop() {
   }
 }
 
+
+# EP32 구성
+
+![ESP32-pinout](https://github.com/jiwoo0914/23_SmartDevicePractice/assets/163699623/9d5d7bcf-3626-4aab-9aa9-c00279f232a7)
+
+
