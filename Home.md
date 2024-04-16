@@ -8,4 +8,4 @@
 
 <a href="https://github.com/jiwoo0914/23_SmartDevicePractice/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%ED%86%B5%EC%8B%A0-%EC%8B%A4%EC%8A%B5">4주차 - 블루투스 통신 실습 </a>
 
-<a href="https://github.com/jiwoo0914/23_SmartDevicePractice/wiki/5%EC%A3%BC%EC%B0%A8">5주차 - 
+<a href="https://github.com/jiwoo0914/23_SmartDevicePractice/wiki/5%EC%A3%BC%EC%B0%A8">5주차 - 간단한 웹 서버 구현
