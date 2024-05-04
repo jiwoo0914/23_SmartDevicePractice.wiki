@@ -10,4 +10,4 @@
 
 <a href="https://github.com/jiwoo0914/23_SmartDevicePractice/wiki/5%EC%A3%BC%EC%B0%A8">5주차 - 간단한 웹 서버 구현
 
-7주차 - 인터넷과 웹서버
+<a href="https://github.com/jiwoo0914/23_SmartDevicePractice/wiki/7%EC%A3%BC%EC%B0%A8"> - 7주차 - 인터넷과 웹서버 </a>
